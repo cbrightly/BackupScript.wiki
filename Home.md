@@ -1,7 +1,7 @@
 <p><a href="https://travis-ci.org/cbrightly/BackupScript" target="_blank"><img src="https://travis-ci.org/cbrightly/BackupScript.svg?branch=master"></a></p>
 <p><h1>Backup Script for BASH: backup.sh</h1>
 
-BackupScript is a useful BASH script for backing up a users home directory (if the user is not 'root') or for backing up entire system (if run as 'root' / with root permissions)</p>
+**BackupScript is a useful BASH script for backing up a users home directory (if the user is not 'root') or for backing up entire system (if run as 'root' / with root permissions). It also backs up /var/www into a separate archive by default.**</p>
 
 <h2>Usage</h2>
 For now, using the script is a rather straightforward affair:
