@@ -45,11 +45,11 @@ this project.
 
 <h2>TODO:</h2>
 <ul>
-      <li>Backup source</li>
-      <li>Backup destination</li>
-      <li>File and folder backup exclusions</li>
-      <li>Option to include or exclude WWW_ROOT (included by default)</li>
-      <li>Source directory for WWW_ROOT</li>
-      <li>Compression variable &amp; arg: tgz, bz2, ???</li>
-      <li>Make backup destination external dev, mounted remote FS or SCP host</li>
+      <li>Add ability to pass switch setting source directory</li>
+      <li>Add ability to pass switch setting destination directory</li>
+      <li>Add switch for file and folder backup exclusions</li>
+      <li>Add optional switch to include or exclude WWW_ROOT (included by default)</li>
+      <li>Optional switch to set source directory for WWW_ROOT</li>
+      <li>Add optional switch to set compression variable &amp; arg: tgz, bz2, ???</li>
+      <li>Optional switch to make backup destination external dev, mounted remote FS or SCP host</li>
 </ul>
